@@ -1056,7 +1056,6 @@ b,
   padding: var(--space-lg);
   box-shadow: var(--shadow-md);
   transition: all var(--transition-standard);
-  height: 100%;
   display: flex;
   flex-direction: column;
 }

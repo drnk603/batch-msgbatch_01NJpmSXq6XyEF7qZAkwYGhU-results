@@ -1,4 +1,77 @@
 <!DOCTYPE html><html lang="de"><head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://domain.com/#org",
+      "name": "domain",
+      "url": "https://domain.com",
+      "email": "reply@domain.com",
+      "telephone": "+49 89 1025499",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sony Center, Potsdamer Platz 10, Floor 2, Office 533, 10785 Berlin"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "reply@domain.com",
+        "telephone": "+49 89 1025499"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://domain.com/#website",
+      "url": "https://domain.com",
+      "name": "domain",
+      "publisher": {
+        "@id": "https://domain.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://domain.com/terms_of_services.html#webpage",
+      "url": "https://domain.com/terms_of_services.html",
+      "name": "Nutzungsbedingungen - domain",
+      "isPartOf": {
+        "@id": "https://domain.com/#website"
+      },
+      "about": {
+        "@id": "https://domain.com/#org"
+      },
+      "inLanguage": "de",
+      "description": "Nutzungsbedingungen für domain - Erfahren Sie mehr über die Bedingungen für die Nutzung unserer Beratungsdienstleistungen, Kontoführung, Zahlungen und Haftungsausschlüsse.",
+      "mainEntity": {
+        "@type": "Service",
+        "name": "Nutzungsbedingungen - domain",
+        "provider": {
+          "@id": "https://domain.com/#org"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://domain.com/terms_of_services.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://domain.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Terms Of Services.Html",
+          "item": "https://domain.com/terms_of_services.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Nutzungsbedingungen für domain - Erfahren Sie mehr über die Bedingungen für die Nutzung unserer Beratungsdienstleistungen, Kontoführung, Zahlungen und Haftungsausschlüsse.">
@@ -11,29 +84,40 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
- </head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="./header-footer.css">
+<link rel="stylesheet" href="./consent.css">
+<script src="./consent.js"></script>
+</head>
  <body>
-  <header class="l-header navbar navbar-expand-md sticky-top bg-white border-bottom">
-   <div class="container-fluid">
-    <a class="navbar-brand" href="/" aria-label="TechConsult Pro Startseite"> 
-     <svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect width="40" height="40" rx="8" fill="#2C2C2C"></rect> <path d="M12 12H28V16H22V28H18V16H12V12Z" fill="#F4E800"></path> <text x="46" y="26" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#2C2C2C">TechConsult</text>
-     </svg> 
-    </a>
-    <button class="c-nav__toggle navbar-toggler" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Navigationsmenü öffnen"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="nav-menu">
-     <nav class="c-nav navbar-nav ms-auto" aria-label="Hauptnavigation">
-      <ul class="c-nav__list navbar-nav">
-       <li class="c-nav__item nav-item"><a class="nav-link" href="/" aria-current="page">Startseite</a></li>
-       <li class="c-nav__item nav-item"><a class="nav-link" href="about.html">Über uns</a></li>
-       <li class="c-nav__item nav-item"><a class="nav-link" href="services.html">Leistungen</a></li>
-       <li class="c-nav__item nav-item"><a class="nav-link" href="contact.html">Kontakt</a></li>
+<header class="dr-header" data-dr-variant="v2">
+  <div class="dr-header-inner">
+    <nav class="dr-nav dr-nav-left" aria-label="Primary navigation left">
+      <ul class="dr-nav-list">
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li>
       </ul>
-     </nav>
-     <a href="contact.html" class="c-button c-button--primary ms-md-3 mt-3 mt-md-0">Beratung anfragen</a>
-    </div>
-   </div>
-  </header>
+    </nav>
+
+    <a class="dr-logo dr-logo-center" href="./index.html" aria-label="domain">domain</a>
+
+    <nav class="dr-nav dr-nav-right" aria-label="Primary navigation right">
+      <ul class="dr-nav-list">
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
+      </ul>
+    </nav>
+
+    <button class="dr-burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="dr-mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="dr-mobile-menu" id="dr-mobile-menu" aria-label="Mobile navigation">
+  <ul class="dr-mobile-nav-list">
+    <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
+  </ul>
+</nav>
+
   <main>
    <div class="container py-4 py-md-5">
     <nav aria-label="breadcrumb" class="mb-4">
@@ -143,7 +227,7 @@
      <section class="mb-5" id="termination">
       <h2 class="h3 fw-bold mb-3">8. Kündigung und Sperrung</h2>
       <h3 class="h5 fw-bold mb-3">8.1 Kündigung durch den Nutzer</h3>
-      <p class="mb-3">Sie können Ihr Konto jederzeit kündigen, indem Sie uns unter info@domain.com kontaktieren. Die Kündigung berührt nicht bereits bestehende vertragliche Verpflichtungen aus laufenden Projekten.</p>
+      <p class="mb-3">Sie können Ihr Konto jederzeit kündigen, indem Sie uns unter reply@domain.com kontaktieren. Die Kündigung berührt nicht bereits bestehende vertragliche Verpflichtungen aus laufenden Projekten.</p>
       <h3 class="h5 fw-bold mb-3">8.2 Kündigung durch domain</h3>
       <p class="mb-3">Wir behalten uns das Recht vor, Ihr Konto zu sperren oder zu kündigen, wenn:</p>
       <ul class="mb-3">
@@ -186,27 +270,61 @@
       <p class="mb-3">Bei Fragen zu diesen Nutzungsbedingungen oder unseren Dienstleistungen kontaktieren Sie uns bitte:</p>
       <address class="mb-3"><strong>domain</strong>
        <br>
-       Adresse: {address}
+       Adresse: Sony Center, Potsdamer Platz 10, Floor 2, Office 533, 10785 Berlin
        <br>
-       Telefon: {telephone}
+       Telefon: +49 89 1025499
        <br>
-       E-Mail: <a href="mailto:info@domain.com" class="text-decoration-none">info@domain.com</a></address>
+       E-Mail: <a href="mailto:reply@domain.com" class="text-decoration-none">reply@domain.com</a></address>
       <p>Unser Kundensupport-Team steht Ihnen von Montag bis Freitag, 9:00 bis 18:00 Uhr zur Verfügung. Wir bemühen uns, alle Anfragen innerhalb von 48 Stunden zu beantworten.</p>
      </section>
      <section class="mb-5" id="severability">
       <h2 class="h3 fw-bold mb-3">15. Salvatorische Klausel</h2>
       <p>Sollte eine Bestimmung dieser Nutzungsbedingungen ganz oder teilweise unwirksam oder undurchführbar sein oder werden, so berührt dies die Gültigkeit der übrigen Bestimmungen nicht. An die Stelle der unwirksamen oder undurchführbaren Bestimmung tritt diejenige wirksame und durchführbare Regelung, deren Wirkungen der wirtschaftlichen Zielsetzung am nächsten kommen, die die Vertragsparteien mit der unwirksamen bzw. undurchführbaren Bestimmung verfolgt haben.</p>
      </section>
-     <footer class="mt-5 pt-4 border-top">
-      <p class="text-muted small">Diese Nutzungsbedingungen wurden zuletzt am 20. Januar 2025 aktualisiert und treten mit sofortiger Wirkung in Kraft.</p>
-      <p class="text-muted small">Weitere rechtliche Informationen finden Sie in unseren ergänzenden Dokumenten:</p>
-      <ul class="list-unstyled small">
-       <li><a href="privacy.html" class="text-decoration-none">Datenschutzerklärung</a></li>
-       <li><a href="cookie_policy.html" class="text-decoration-none">Cookie-Richtlinie</a></li>
-       <li><a href="gdpr-rights.html" class="text-decoration-none">DSGVO-Rechte</a></li>
-       <li><a href="impressum.html" class="text-decoration-none">Impressum</a></li>
-      </ul>
-     </footer>
+     <footer class="dr-footer" aria-label="Seitenfuß">
+  <div class="dr-footer-inner">
+    <div class="dr-footer-brand-contact">
+      <div class="dr-footer-brand">
+        <span class="dr-footer-logo-text" aria-label="domain">domain</span>
+      </div>
+      <div class="dr-footer-contact" aria-label="Kontaktinformationen">
+        <h2 class="dr-footer-heading">Kontakt</h2>
+        <p class="dr-footer-contact-item dr-footer-contact-address"><span class="dr-footer-contact-label">Adresse:</span> Sony Center, Potsdamer Platz 10, Floor 2, Office 533, 10785 Berlin</p>
+        <p class="dr-footer-contact-item dr-footer-contact-phone"><span class="dr-footer-contact-label">Telefon:</span> <a href="tel:+49 89 1025499">+49 89 1025499</a></p>
+        <p class="dr-footer-contact-item dr-footer-contact-email"><span class="dr-footer-contact-label">E-Mail:</span> <a href="mailto:reply@domain.com">reply@domain.com</a></p>
+      </div>
+    </div>
+
+    <div class="dr-footer-nav-legal">
+      <nav class="dr-footer-nav" aria-label="Hauptnavigation im Footer">
+        <h2 class="dr-footer-heading">Navigation</h2>
+        <ul class="dr-footer-nav-list">
+          <li class="dr-footer-nav-item"><a href="./index.html">Home</a></li>
+          <li class="dr-footer-nav-item"><a href="./about.html">About</a></li>
+          <li class="dr-footer-nav-item"><a href="./contact.html">Contact</a></li>
+          <li class="dr-footer-nav-item"><a href="./services.html">Services</a></li>
+        </ul>
+      </nav>
+
+      <nav class="dr-footer-legal" aria-label="Rechtliches">
+        <h2 class="dr-footer-heading">Rechtliches</h2>
+        <ul class="dr-footer-legal-list">
+          <li class="dr-footer-legal-item"><a href="./privacy.html">Privacy Policy</a></li>
+          <li class="dr-footer-legal-item"><a href="./terms_of_services.html">Terms of Service</a></li>
+          <li class="dr-footer-legal-item"><a href="./terms_and_conditions.html">Terms and Conditions</a></li>
+          <li class="dr-footer-legal-item"><a href="./cookie_policy.html">Cookie Policy</a></li>
+          <li class="dr-footer-legal-item"><a href="./gdpr-rights.html">GDPR Rights</a></li>
+          <li class="dr-footer-legal-item"><a href="./impressum.html">Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="dr-footer-bottom">
+    <p class="dr-footer-disclaimer">Diese Website wird von domain bereitgestellt. Alle Inhalte auf domain.com dienen ausschließlich Informationszwecken und stellen keine rechtliche, finanzielle oder sonstige professionelle Beratung dar.</p>
+    <p class="dr-footer-meta"><span class="dr-year"></span> © domain. All rights reserved.</p>
+  </div>
+</footer>
     </article>
    </div>
   </main>
@@ -219,13 +337,13 @@
       <div class="c-contact-info">
        <p class="mb-2"><strong>Adresse:</strong>
         <br>
-        {address}</p>
+        Sony Center, Potsdamer Platz 10, Floor 2, Office 533, 10785 Berlin</p>
        <p class="mb-2"><strong>Telefon:</strong>
         <br>
-        <a href="tel:{telephone}" class="text-light text-decoration-none">{telephone}</a></p>
+        <a href="tel:+49 89 1025499" class="text-light text-decoration-none">+49 89 1025499</a></p>
        <p class="mb-0"><strong>E-Mail:</strong>
         <br>
-        <a href="mailto:info@domain.com" class="text-light text-decoration-none">info@domain.com</a></p>
+        <a href="mailto:reply@domain.com" class="text-light text-decoration-none">reply@domain.com</a></p>
       </div>
      </div>
      <div class="col-12 col-md-4">
@@ -260,6 +378,18 @@
     </div>
    </div>
   </footer>
-  <script src="script.js" defer=""></script>
+  
  
+  
+  
+
+<script src="script.js" defer=""></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+if (typeof AOS !== "undefined" && !window.__AOS_INITIALIZED__) {
+  AOS.init({ once: true, duration: 700, easing: "ease-out-cubic" });
+  window.__AOS_INITIALIZED__ = true;
+}
+</script>
+<script src="./header-footer.js"></script>
 </body></html>
