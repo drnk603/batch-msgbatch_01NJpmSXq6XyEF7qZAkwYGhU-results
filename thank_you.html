@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="nl">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+ </head>
+ <body>
+  <header class="l-header navbar navbar-expand-md sticky-top bg-white border-bottom">
+   <div class="container-fluid">
+    <a class="navbar-brand" href="/" aria-label="TechConsult Pro Startseite"> 
+     <svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="40" height="40" rx="8" fill="#2C2C2C" /> <path d="M12 12H28V16H22V28H18V16H12V12Z" fill="#F4E800" /> <text x="46" y="26" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#2C2C2C">TechConsult</text>
+     </svg> 
+    </a>
+    <button class="c-nav__toggle navbar-toggler" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Navigationsmenü öffnen"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav-menu">
+     <nav class="c-nav navbar-nav ms-auto" aria-label="Hauptnavigation">
+      <ul class="c-nav__list navbar-nav">
+       <li class="c-nav__item nav-item"><a class="nav-link" href="/" aria-current="page">Startseite</a></li>
+       <li class="c-nav__item nav-item"><a class="nav-link" href="about.html">Über uns</a></li>
+       <li class="c-nav__item nav-item"><a class="nav-link" href="services.html">Leistungen</a></li>
+       <li class="c-nav__item nav-item"><a class="nav-link" href="contact.html">Kontakt</a></li>
+      </ul>
+     </nav>
+     <a href="contact.html" class="c-button c-button--primary ms-md-3 mt-3 mt-md-0">Beratung anfragen</a>
+    </div>
+   </div>
+  </header>
+  <main>
+   <section class="hero-section py-5 text-center" data-aos="fade-up">
+    <div class="container py-md-5">
+     <div class="row justify-content-center">
+      <div class="col-12 col-lg-8">
+       <h1 class="display-4 fw-bold mb-3">Bedankt voor uw aanvraag!</h1>
+       <p class="lead mb-4">Uw bericht is succesvol verzonden. Wij nemen binnen 24 uur contact met u op om de details te bespreken.</p>
+       <a href="index.html" class="c-button c-button--primary c-button--large me-sm-3">Terug naar Home</a> <a href="services.html" class="c-button c-button--secondary c-button--large mt-3 mt-sm-0">Bekijk Diensten</a>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="py-4 py-md-5 bg-light" data-aos="fade-up">
+    <div class="container text-center">
+     <div class="ratio ratio-16x9 mb-4" style="max-width:800px;margin:auto;">
+      <img src="https://images.unsplash.com/photo-1597764690523-15bea4c581c9?w=800&amp;h=450&amp;fit=crop" alt="Bedankt voor uw aanvraag bij AutoService Premium" class="img-fluid rounded" loading="lazy" width="800" height="450" style="object-fit:cover">
+     </div>
+     <h2 class="display-6 fw-bold mb-3">We staan klaar om uw auto in topconditie te houden</h2>
+     <p class="lead text-muted mb-4">Onze experts nemen spoedig contact met u op voor de bevestiging van uw afspraak.</p>
+     <a href="about.html" class="c-button c-button--outline">Meer over ons</a>
+    </div>
+   </section>
+  </main>
+  <footer class="l-footer bg-dark text-light py-5">
+   <div class="container py-4">
+    <div class="row gy-4">
+     <div class="col-12 col-md-4">
+      <h3 class="h5 fw-bold mb-3">TechConsult Pro</h3>
+      <p class="mb-3">Ihr Partner für strategische Unternehmensberatung und digitale Transformation in Deutschland.</p>
+      <div class="c-contact-info">
+       <p class="mb-2"><strong>Adresse:</strong>
+        <br>
+        {address}</p>
+       <p class="mb-2"><strong>Telefon:</strong>
+        <br>
+        <a href="tel:{telephone}" class="text-light text-decoration-none">{telephone}</a></p>
+       <p class="mb-0"><strong>E-Mail:</strong>
+        <br>
+        <a href="mailto:info@domain.com" class="text-light text-decoration-none">info@domain.com</a></p>
+      </div>
+     </div>
+     <div class="col-12 col-md-4">
+      <h3 class="h5 fw-bold mb-3">Navigation</h3>
+      <nav aria-label="Footer-Navigation">
+       <ul class="list-unstyled">
+        <li class="mb-2"><a href="/" class="text-light text-decoration-none">Startseite</a></li>
+        <li class="mb-2"><a href="about.html" class="text-light text-decoration-none">Über uns</a></li>
+        <li class="mb-2"><a href="services.html" class="text-light text-decoration-none">Leistungen</a></li>
+        <li class="mb-2"><a href="contact.html" class="text-light text-decoration-none">Kontakt</a></li>
+       </ul>
+      </nav>
+     </div>
+     <div class="col-12 col-md-4">
+      <h3 class="h5 fw-bold mb-3">Rechtliches</h3>
+      <nav aria-label="Rechtliche Links">
+       <ul class="list-unstyled">
+        <li class="mb-2"><a href="privacy.html" class="text-light text-decoration-none">Datenschutzerklärung</a></li>
+        <li class="mb-2"><a href="terms.html" class="text-light text-decoration-none">AGB</a></li>
+        <li class="mb-2"><a href="impressum.html" class="text-light text-decoration-none">Impressum</a></li>
+        <li class="mb-2"><a href="cookie_policy.html" class="text-light text-decoration-none">Cookie-Richtlinie</a></li>
+        <li class="mb-2"><a href="gdpr-rights.html" class="text-light text-decoration-none">DSGVO-Rechte</a></li>
+       </ul>
+      </nav>
+     </div>
+    </div>
+    <hr class="my-4 bg-light">
+    <div class="row">
+     <div class="col-12 text-center">
+      <p class="mb-0">© 2025 TechConsult Pro. Alle Rechte vorbehalten.</p>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <script src="script.js" defer></script>
+ </body>
+</html>
